@@ -3,23 +3,25 @@
 # Assignment of values.
 a = 10
 x = 5
-panjang = 1000
+long = 1000
 
-print("Nilai a = ", a)
-print("Nilai x = ", x)
-print("Nilai panjang = ", panjang)
+# First call.
+print("Value a = ", a)
+print("Value x = ", x)
+print("Value long = ", long)
 
 # Naming.
-nilai_y = 15 # Dengaan menggunakan underscore
-juta10 = 10000000 # Tidak boleh menggunakan angka di depan
-nilaiZ = 17.5 # Ini boleh
+value_y = 15 # By using underscore.
+million10 = 10000000 # Do not use numbers in front.
+valueZ = 17.5 # Examples of naming like this are fine.
 
-# Second summons.
-print("Nilai a = ", a)
+# Second call.
+print("Value a now = ", a)
 a = 7
-print("Nilai a sekarang = ", a)
+print("Value a now = ", a)
 
 # Indirect assignment.
 b = a
-print("Nilai b = ", b)
+print("Value b = ", b)
+
 
